@@ -109,8 +109,8 @@ I'm a Computer Science undergraduate at **VIT-AP University (2027)** focused on 
 ## 📊 GitHub at a Glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=naveen457&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveen457&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=naveen457&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=naveen457&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
 </div>
 
 <div align="center">
